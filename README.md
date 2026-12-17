@@ -1,4 +1,4 @@
-[12/17/2026 2:28 PM] Hein Htat Aung🦝: # AgriGuard – Cloud-Based Smart Agriculture Platform
+# AgriGuard – Cloud-Based Smart Agriculture Platform
 
 ## Overview
 
@@ -146,7 +146,7 @@ pip install -r requirements.txt
 
 python app.py
 8. Open your browser and visit:
-[12/17/2026 2:28 PM] Hein Htat Aung🦝: http://127.0.0.1:5000
+http://127.0.0.1:5000
 ## Cloud Deployment
 
 AgriGuard uses cloud services to make the application accessible online.
@@ -172,8 +172,8 @@ AgriGuard was developed as a university Cloud Computing project to demonstrate h
 
 Developed as a university group project.
 
-Mg Hein Htat Aung ( Nova86X )
-Mg Swan Htet ( swan1910163 )
+Mg Hein Htat Aung ( Nova86X ), 
+Mg Swan Htet ( swan1910163 ), 
 Ma May Phyu Sin Thant ( MayPhyu1019 )
 
 
